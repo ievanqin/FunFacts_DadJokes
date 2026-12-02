@@ -1,0 +1,8 @@
+{
+  "name": "funfacts-dadjokes",
+  "compatibility_date": "2026-11-03",
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist" },
+  "workers_dev": false,
+  "preview_urls": false
+}
